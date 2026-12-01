@@ -65,64 +65,11 @@
       "prev_chars": 344,
       "depth": 1,
       "parent": null,
-      "sections": 2,
-      "text_chars": 344,
-      "fetched_chars": 344,
-      "html_bytes": 3010,
-      "subnav": [
-        {
-          "path": "/view/ska-korea/meetings/aug-2026-ska-korea-summer-workshop",
-          "title": "2026SKA KoreaSummerWorkshop,Aug.19–21"
-        },
-        {
-          "path": "/view/ska-korea/meetings/dec-2025-ska-korea-workshop",
-          "title": "2025 SKA KoreaWinterWorkshop, Dec. 17–18"
-        },
-        {
-          "path": "/view/ska-korea/meetings/sep-2025-ska-korea-workshop",
-          "title": "2025 SKA KoreaFallWorkshop, Sep. 26"
-        },
-        {
-          "path": "/view/ska-korea/meetings/jun-2025-ska-korea-workshop",
-          "title": "2025 SKA KoreaSummerWorkshop, Jun. 25–26"
-        },
-        {
-          "path": "/view/ska-korea/meetings/april-2025-korea-spring-meeting",
-          "title": "2025 SKA KoreaSpringWorkshop, Apr. 2"
-        },
-        {
-          "path": "/view/ska-korea/meetings/dec-2024-ska-korea-winter-meeting",
-          "title": "2024 SKA KoreaWinterWorkshop, Dec. 18–19"
-        },
-        {
-          "path": "/view/ska-korea/meetings/2024jul-ska-korea",
-          "title": "2024 SKA KoreaSummerWorkshop, Jul. 25–26"
-        },
-        {
-          "path": "/view/ska-korea/meetings/2024feb-ska-korea",
-          "title": "2024 SKA KoreaWinterWorkshop, Feb. 20–21"
-        },
-        {
-          "path": "/view/ska-korea/meetings/2023aug-ska-korea",
-          "title": "2023 SKA KoreaSummerWorkshop, Aug. 23–24"
-        },
-        {
-          "path": "/view/ska-korea/meetings/jan-2023-ska-korea-winter-meeting",
-          "title": "2023 SKA KoreaWinterWorkshop, Jan. 18–19"
-        },
-        {
-          "path": "/view/ska-korea/meetings/april-2025-kas-spring-ska-special-session",
-          "title": "2025 KAS Spring Meeting, Apr. 9"
-        },
-        {
-          "path": "/view/ska-korea/meetings/april-2024-kas-spring-ska-special-session",
-          "title": "2024 KAS Spring Meeting, Apr. 19"
-        },
-        {
-          "path": "/view/ska-korea/meetings/april-2023-kas-spring-ska-special-session",
-          "title": "2023 KAS Spring Meeting, Apr. 12"
-        }
-      ],
+      "sections": 4,
+      "text_chars": 1085,
+      "fetched_chars": 1085,
+      "html_bytes": 13430,
+      "subnav": [],
       "banner": {
         "image": null,
         "text": "SKA Korea Meetings",
@@ -676,26 +623,6 @@
       "banner": {
         "image": "meetings__jun-2025-ska-korea-workshop_banner",
         "text": "2025 SKA-Korea Summer Workshop",
-        "poster": false
-      }
-    },
-    {
-      "path": "/view/ska-korea/meetings/jun-2026-ska-korea-summer-workshop",
-      "url": "https://sites.google.com/view/ska-korea/meetings/jun-2026-ska-korea-summer-workshop",
-      "slug": "meetings__jun-2026-ska-korea-summer-workshop",
-      "title": "2026 SKA Korea Summer Workshop",
-      "held": false,
-      "prev_chars": 148,
-      "depth": 2,
-      "parent": "meetings",
-      "sections": 2,
-      "text_chars": 148,
-      "fetched_chars": 148,
-      "html_bytes": 1577,
-      "subnav": [],
-      "banner": {
-        "image": "meetings__jun-2026-ska-korea-summer-workshop_banner",
-        "text": "2026 SKA Korea Summer Workshop",
         "poster": false
       }
     },
