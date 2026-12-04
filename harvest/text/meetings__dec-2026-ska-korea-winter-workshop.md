@@ -98,8 +98,8 @@ Session B-3. [Chair: TBA]
 
 Session B-4. [Chair: TBA]
 
-                  - 11:00 - 11:30 David Ryum ((주)에이에스비), TBD (23 + 7 min?)
-                  - 11:30 - 12:00 Jake Kim ((주)모비스), TBD (23 + 7 min?)
+                  - 11:00 - 11:30 David Ryum ((주)에이에스비), TBD (25 + 5 min)
+                  - 11:30 - 12:00 Jake Kim ((주)모비스), TBD (25 + 5 min)
 
 12:00 - 13:30 Lunch (90 min)
 
@@ -141,7 +141,7 @@ Session D. Breakout sessions [Chair: TBA]
 11:00 - 11:20 Coffee Break (20 min)
 
                   - 11:20 - 12:20 Breakout session summary (Groups A, B, C, D) (60 min)
-                  - 12:20 - 12:40 Korea's coordinated science, SRC, technology and SKA students/postdocs (20 min)
+                  - 12:20 - 12:40 Discussion: Korea's coordinated science, SRC, technology and SKA students/postdocs (20 min)
                   - 12:40 - 12:55 Summary and closing remarks (15 min)
 
 Participants:
