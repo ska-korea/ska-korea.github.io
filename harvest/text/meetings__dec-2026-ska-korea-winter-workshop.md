@@ -136,7 +136,7 @@ Day 3. Dec 18 (Fri)
 Session D. Breakout sessions [Chair: TBA]
 
                   - 09:30 - 09:40 Opening and instructions for breakout sessions (20 min)
-                  - 09:40 - 11:00 Parallel breakout discussions A, B, C, D (100 min)Breakout A. SRC & Computing InfrastructureBreakout B. SKA Technology Development + IndustriesBreakout C. SKA ScienceBreakout D. Early-Career Development & Project Coordination
+                  - 09:40 - 11:00 Parallel breakout discussions A, B, C, D (100 min)Breakout A. SKA ScienceBreakout B. SRC & Computing InfrastructureBreakout C. SKA Technology Development + IndustriesBreakout D. Early-Career Development & Project Coordination
 
 11:00 - 11:20 Coffee Break (20 min)
 
@@ -251,4 +251,4 @@ Sponsors
 
 ![](images/meetings__dec-2026-ska-korea-winter-workshop_14)
 
-Last edit: 25 Nov 2026
+Last edit: 5 Dec 2026
