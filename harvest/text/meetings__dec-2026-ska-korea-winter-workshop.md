@@ -83,7 +83,7 @@ Session B-2. [Chair: TBA]
                   - 16:55 - 17:10 Hyein Yoon (KASI), Progress on the ASKAP Wide-field HI Absorption Survey and a New Survey of the Northern Sky (12+3 min)
                   - 17:10 - 17:25 Jae-Young Kim (UNIST), Towards SKA SV observations: case studies of LLAGNs and IMBHs (12+3 min)
                   - 17:25 - 17:40 Jongho Park (KHU), Bayesian Imaging for the SKA Era: Lessons from a 25-Source VLBA Benchmark (12+3 min)
-                  - 17:40 - 18:07 Junghwan Oh (ASTRON), MeerKAT + EVN (Zoom; 12+3 min)
+                  - 17:40 - 18:05 Junghwan Oh (ASTRON), MeerKAT + EVN (Zoom; 20+5 min)
 
 Day 2. Dec 17 (Thu)
 
@@ -178,10 +178,9 @@ Contributions from all SKA-related researchers are welcome, with particular enco
                   - Jake Kim ((주)모비스)
                   - Jeein Kim (Yonsei Univ.)
                   - Jin Woo Kim (CNU)
-                  - Jongsoo Kim (KASI)
                   - Jungha Kim (KASI)
-
                   - Junhan Kim (KAIST)
+
                   - Minjae Kim (KASA)
                   - Minji Kim (UST/KASI)
                   - Minsu Kim (Sejong Univ./ KASI)
@@ -191,8 +190,8 @@ Contributions from all SKA-related researchers are welcome, with particular enco
                   - Woojin Kwon (SNU)
                   - Bumhyun Lee (Yonsei Univ.)
                   - Dahee Lee (Chosun Univ.)
-
                   - Deokhyeong Lee (UNIST)
+
                   - Kibeop Lee (Yonsei Univ.)
                   - Kyoung-Sun Lee (SNU)
                   - Min-Young Lee (KASI)
@@ -202,8 +201,9 @@ Contributions from all SKA-related researchers are welcome, with particular enco
                   - Arpita Misra (KASI/Yonsei Univ.)
                   - Satyajeet Moharana (UST/KASI)
                   - Sinyeon Namkung (Sejong Univ.)
-
                   - Sihyeong Noh (Sejong Univ.)
+
+                  - Hye Yoon Oh (KT SAT)
                   - Minji Oh (Chosun Univ.)
                   - Se-Heon Oh (Sejong Univ.)
                   - Se-Jin Oh (KASI)
@@ -225,6 +225,7 @@ Contributions from all SKA-related researchers are welcome, with particular enco
                   - Mingyeong Yang (UST/KASI)
                   - Soyeon Yeo (KNU)
 
+                  - Byeong Guk Yeom (KT SAT)
                   - Jaehwan Yeom (KASI)
                   - Hyein Yoon (KASI)
                   - Jessica Yeojin You (CNU)
