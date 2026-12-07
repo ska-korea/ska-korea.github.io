@@ -8,5 +8,5 @@
 
 시간: 13시30분 - 15시
 
-![](images/meetings__april-2024-kas-spring-ska-special-session_43)
 ![](images/meetings__april-2024-kas-spring-ska-special-session_44)
+![](images/meetings__april-2024-kas-spring-ska-special-session_45)

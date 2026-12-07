@@ -38,7 +38,7 @@ We have a registration fee that varies by group.
                   - Student/ECR*: 80,000 KRW (~50 Euro)
 *maximum 5 years since PhD
 
-![](images/meetings__oct-2026-sparcs-xiv_15)
+![](images/meetings__oct-2026-sparcs-xiv_16)
 (Image credit: EMU, Tessa Vernstrom)
 
 ## Meeting Information
@@ -107,8 +107,8 @@ SEOUL MICE PLAZA, Seoul, South Korea
 
 ## SPARCS XIV Group photo
 
-![](images/meetings__oct-2026-sparcs-xiv_16)
 ![](images/meetings__oct-2026-sparcs-xiv_17)
+![](images/meetings__oct-2026-sparcs-xiv_18)
 
 ## More about SPARCS
 
@@ -118,10 +118,10 @@ SEOUL MICE PLAZA, Seoul, South Korea
 
 ## Sponsored by
 
-![](images/meetings__oct-2026-sparcs-xiv_18)
 ![](images/meetings__oct-2026-sparcs-xiv_19)
 ![](images/meetings__oct-2026-sparcs-xiv_20)
 ![](images/meetings__oct-2026-sparcs-xiv_21)
+![](images/meetings__oct-2026-sparcs-xiv_22)
 
 ## Code of Conduct
 
