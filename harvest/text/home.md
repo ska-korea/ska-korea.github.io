@@ -5,7 +5,6 @@
 ## Upcoming Meetings
 
                   - [2026 SKA Korea Winter Workshop, Dec. 16–18, Yonsei Univ, Seoul](/meetings/dec-2026-ska-korea-winter-workshop)
-                  - MultiView and its Scietific utilization, Dec. 2-4 (2026), Incheon, Stay tuned!
 
 ## SKA: Square Kilometre Array
 One global observatory, Two telescopes, Three continents
