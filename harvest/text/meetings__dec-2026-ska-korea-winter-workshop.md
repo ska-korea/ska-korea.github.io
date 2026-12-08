@@ -226,4 +226,4 @@ Sponsors
 
 ![](images/meetings__dec-2026-ska-korea-winter-workshop_15)
 
-Last edit: 5 Dec 2026
+Last edit: 8 Dec 2026
