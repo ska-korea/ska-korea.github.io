@@ -91,7 +91,7 @@ Session B-6. [Chair: Bumhyun Lee]
                   - 15:00 - 15:15 Jaeyeon Kim (KHU), MISTY: Mapping the baryon cycle of nearby dwarf galaxies on 100 pc scales (12+3 min)
                   - 15:15 - 15:30 Minsu Kim (Sejong Univ./ KASI), Azimuthal HI kinematics of Virgo cluster dwarf galaxies (12+3 min)
                   - 15:30 - 16:00 Sinyeon Namkung (Sejong Univ.), Probing the origin of non-bulk HI gas motions in virgo dwarfs through kinematics and energetics (12+3 min)
-                  - 15:45 - 16:00 Sanghyeon Han (Sejong Univ.), Darwin 시뮬레이션 + horizon (12+3 min)
+                  - 15:45 - 16:00 Sanghyeon Han (Sejong Univ.), Modeling HI in Dwarf Galaxies in the DARWIN Simulations and Generating Mock Observations (12+3 min)
 
 16:00 - 16:20 Coffee Break (20 min)
 
@@ -145,7 +145,6 @@ Contributions from all SKA-related researchers are welcome, with particular enco
                   - Taeho Kang (UNIST)
 
                   - Chanho Kim (CBNU)
-                  - Duhwan Kim (UNIST)
                   - Hyeon Kim (Sejong Univ.)
                   - Jaeyeon Kim (KHU)
                   - Jae-Young Kim (UNIST)
@@ -154,8 +153,8 @@ Contributions from all SKA-related researchers are welcome, with particular enco
                   - Jin Woo Kim (CNU)
                   - Jungha Kim (KASI)
                   - Junhan Kim (KAIST)
-
                   - Minjae Kim (KASA)
+
                   - Minji Kim (UST/KASI)
                   - Minsu Kim (Sejong Univ./ KASI)
                   - Shinyoung Kim (KASI)
@@ -165,8 +164,8 @@ Contributions from all SKA-related researchers are welcome, with particular enco
                   - Bumhyun Lee (Yonsei Univ.)
                   - Dahee Lee (Chosun Univ.)
                   - Deokhyeong Lee (UNIST)
-
                   - Kibeop Lee (Yonsei Univ.)
+
                   - Kyoung-Sun Lee (SNU)
                   - Min-Young Lee (KASI)
                   - Seung Yeon Lee (UNIST)
@@ -176,20 +175,19 @@ Contributions from all SKA-related researchers are welcome, with particular enco
                   - Satyajeet Moharana (UST/KASI)
                   - Siyeon Namkung (Sejong Univ.)
                   - Sihyeong Noh (Sejong Univ.)
-
                   - Hye Yoon Oh (KT SAT)
+
                   - Minji Oh (Chosun Univ.)
                   - Se-Heon Oh (Sejong Univ.)
                   - Se-Jin Oh (KASI)
                   - Hyunbae Park (IBS)
                   - Jongho Park (KHU)
                   - Minseo Park (CBNU)
-                  - Sunghee Park (UNIST)
                   - David Parkinson (KASI)
                   - Dongsu Ryu (UNIST)
-
                   - Eojin Ryu (Chosun Univ.)
                   - Mingyu Ryu (UNIST)
+
                   - David Ryum ((주)에이에스비)
                   - Gi-Chan Shin (Sejong Univ.)
                   - Bong Won Sohn (KASI)
@@ -198,9 +196,9 @@ Contributions from all SKA-related researchers are welcome, with particular enco
                   - Brandon Venville (KASI)
                   - Mingyeong Yang (UST/KASI)
                   - Soyeon Yeo (KNU)
-
                   - Byeong Guk Yeom (KT SAT)
                   - Jaehwan Yeom (KASI)
+
                   - Hyein Yoon (KASI)
                   - Jessica Yeojin You (CNU)
 
