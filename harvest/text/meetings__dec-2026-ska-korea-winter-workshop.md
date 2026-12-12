@@ -61,7 +61,7 @@ Session B-2. [Chair: Daniel Han]
 
 Day 2. Dec 17 (Thu)
 
-Session B-3. [Chair: TBA]
+Session B-3. [Chair: Jiakang Han]
 
                   - 09:30 - 09:45 Intae Jung (CBNU), Tracing the Growth of Ionized Bubbles with Lyα in the Epoch of Reionization (12+3 min)
                   - 09:45 - 10:00 Jiakang Han (KASI), MeerKAT UHF 21cm Intensity Mapping × DES RedMaGiC Cross-Correlations (12+3 min)
@@ -224,4 +224,4 @@ Sponsors
 
 ![](images/meetings__dec-2026-ska-korea-winter-workshop_15)
 
-Last edit: 8 Dec 2026
+Last edit: 11 Dec 2026
