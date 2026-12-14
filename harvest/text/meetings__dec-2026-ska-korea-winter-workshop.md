@@ -219,6 +219,7 @@ Local Organizing Committee
                   - BANG, Taehyeon (Yonsei University)
                   - LEE, Kibeop (Yonsei University)
                   - YOON, Hyein (KASI)
+                  - CHAE, Myungjoo (Yonsei University)
 
 Sponsors
 
