@@ -35,7 +35,7 @@ Day 1. Dec 16 (Wed)
 Session A. The Current Status of SKA-Korea: SKA Korea Project [Chair: Se-Heon Oh]
 
                   - 13:00 - 13:15 Welcome [Kyungin Kang (KASA), Se-Jin Oh (KASI)]
-                  - 13:15 - 13:40 Minjae Kim (KASA), TBD (20+5 min)
+                  - 13:15 - 13:40 Minjae Kim (KASA), SKA Korea: Government Progress , Roadmap, and Support for Researchers (20+5 min)
                   - 13:40 - 14:05 Bong Won Sohn (KASI), SKA Korea, current status and future perspective (20+5 min)
                   - 14:05 - 14:30 Jungha Kim (KASI), SRCNet & krSRC: Status, Roadmap, and Computing Infrastructure (20+5 min)
 
@@ -45,19 +45,19 @@ Session B. The Current Status of SKA-Korea: SKA Korea Science
 
 Session B-1. [Chair: Arpita Misra]
 
-                  - 15:00 - 15:25 Dongsu Ryu (UNIST), Faraday Tomography of Simulated Radio Relics (20+5 min)
-                  - 15:25 - 15:50 David Parkinson (KASI), Mapping Large-Scale Structure with Radio Continuum Galaxies: From EMU to the SKA (20+5 min)
-                  - 15:50 - 16:15 Minji Oh (Chosun Univ.), Probing 21cm physics at low- and high-z (20+5 min)
+                  - 15:05 - 15:30 Dongsu Ryu (UNIST), Faraday Tomography of Simulated Radio Relics (20+5 min)
+                  - 15:30 - 15:55 David Parkinson (KASI), Mapping Large-Scale Structure with Radio Continuum Galaxies: From EMU to the SKA (20+5 min)
+                  - 15:55 - 16:20 Minji Oh (Chosun Univ.), Probing 21cm physics at low- and high-z (20+5 min)
 
-16:15 - 16:40 Coffee Break (25 min)
+16:20 - 16:50 Coffee Break (30 min)
 
 Session B-2. [Chair: Daniel Han]
 
-                  - 16:40 - 17:05 Min-Young Lee (KASI), SKA Galactic Science: GASKAP updates and highlights (20+5 min)
-                  - 17:05 - 17:20 Hyein Yoon (KASI), Progress on the ASKAP Wide-field HI Absorption Survey and a New Survey of the Northern Sky (12+3 min)
-                  - 17:20 - 17:35 Jae-Young Kim (UNIST), Towards SKA SV observations: case studies of LLAGNs and IMBHs (12+3 min)
-                  - 17:35 - 17:50 Jongho Park (KHU), Bayesian Imaging for the SKA Era: Lessons from a 25-Source VLBA Benchmark (12+3 min)
-                  - 17:50 - 18:15 Junghwan Oh (ASTRON), MeerKAT + EVN (Zoom; 20+5 min)
+                  - 16:50 - 17:15 Min-Young Lee (KASI), SKA Galactic Science: GASKAP updates and highlights (20+5 min)
+                  - 17:15 - 17:30 Hyein Yoon (KASI), Progress on the ASKAP Wide-field HI Absorption Survey and a New Survey of the Northern Sky (12+3 min)
+                  - 17:30 - 17:45 Jae-Young Kim (UNIST), Towards SKA SV observations: case studies of LLAGNs and IMBHs (12+3 min)
+                  - 17:45 - 18:00 Jongho Park (KHU), Bayesian Imaging for the SKA Era: Lessons from a 25-Source VLBA Benchmark (12+3 min)
+                  - 18:00 - 18:25 Junghwan Oh (ASTRON), MeerKAT + EVN (Zoom; 20+5 min)
 
 Day 2. Dec 17 (Thu)
 
