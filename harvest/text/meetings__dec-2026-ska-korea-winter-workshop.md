@@ -90,7 +90,7 @@ Session B-6. [Chair: Bumhyun Lee]
 
                   - 15:00 - 15:15 Jaeyeon Kim (KHU), MISTY: Mapping the baryon cycle of nearby dwarf galaxies on 100 pc scales (12+3 min)
                   - 15:15 - 15:30 Minsu Kim (Sejong Univ./ KASI), Azimuthal HI kinematics of Virgo cluster dwarf galaxies (12+3 min)
-                  - 15:30 - 16:00 Siyeon Namkung (Sejong Univ.), Probing the origin of non-bulk HI gas motions in virgo dwarfs through kinematics and energetics (12+3 min)
+                  - 15:30 - 15:45 Siyeon Namkung (Sejong Univ.), Probing the origin of non-bulk HI gas motions in virgo dwarfs through kinematics and energetics (12+3 min)
                   - 15:45 - 16:00 Sanghyeon Han (Sejong Univ.), Modeling HI in Dwarf Galaxies in the DARWIN Simulations and Generating Mock Observations (12+3 min)
 
 16:00 - 16:20 Coffee Break (20 min)
