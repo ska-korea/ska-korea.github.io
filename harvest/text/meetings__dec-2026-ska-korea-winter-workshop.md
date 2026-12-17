@@ -16,13 +16,17 @@ As Korea's part in the SKA becomes more active, the SKA Korea Winter Workshop 20
 
 We especially encourage students in the SKA Korea funding programmes to present. Talks on new ideas, ongoing work, or early results are all welcome.
 
+![](images/meetings__dec-2026-ska-korea-winter-workshop_14)
+![](images/meetings__dec-2026-ska-korea-winter-workshop_15)
+![](images/meetings__dec-2026-ska-korea-winter-workshop_16)
+
 Registration: Closed
 
 Location
 
                   - 연세대학교, 백양누리 B146, 곽정환 홀 / B146 Baekyangnuri, Kwak Joung-Hwan Challenge Hall, Yonsei University, Seoul
 
-![](images/meetings__dec-2026-ska-korea-winter-workshop_14)
+![](images/meetings__dec-2026-ska-korea-winter-workshop_17)
 
 Venue Guide download (high-resolution) : [DOWNLOAD](https://www.dropbox.com/scl/fi/9sd6vazmi15eoquzazrk9/_A0_-_v4.pdf?rlkey=1ig1lfcuugtbkvl5bua5n1ru6&st=hryylqg9&dl=0)
 
@@ -223,6 +227,6 @@ Local Organizing Committee
 
 Sponsors
 
-![](images/meetings__dec-2026-ska-korea-winter-workshop_15)
+![](images/meetings__dec-2026-ska-korea-winter-workshop_18)
 
 Last edit: 11 Dec 2026
