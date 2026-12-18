@@ -113,7 +113,7 @@ Day 3. Dec 18 (Fri)
 
 Session D. Breakout sessions [Chair: Se-Heon Oh]
 
-                  - 09:30 - 09:40 Opening and instructions for breakout sessions (20 min)
+                  - 09:30 - 09:40 Opening and instructions for breakout sessions (10 min)
                   - 09:40 - 11:00 Parallel breakout discussions A, B, C, D (100 min)Breakout A. SKA ScienceBreakout B. SRC & Computing InfrastructureBreakout C. SKA Technology Development + IndustriesBreakout D. Early-Career Development & Project Coordination
 
 11:00 - 11:20 Coffee Break (20 min)
